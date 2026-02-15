@@ -1,0 +1,1 @@
+# Google-Segment-Comparison-Scorecard
