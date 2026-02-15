@@ -5,6 +5,10 @@ This project is a financial performance dashboard built using an AI generated da
 
 The dataset is simulated and does not represent actual financial filings.
 
+## Live Dashboard
+View the interactive dashboard on Tableau Public:  
+https://public.tableau.com/app/profile/shreyas.shinde/viz/Google-Segment-Comparison-Scorecard/Dashboard1
+
 ## Project Objective
 To build a segment level scorecard that enables comparison of revenue, operating income, and net income across major Google business units.
 
@@ -33,8 +37,8 @@ The dashboard focuses on clear KPI hierarchy, structured financial storytelling,
 - Interactive filtering by quarter
 
 ## Tools Used
-- Power BI
-- DAX for KPI calculations
+- Tableau
+- Calculated Fields for KPI calculations
 - AI generated financial dataset
 
 ## Key Insights
@@ -45,7 +49,7 @@ The dashboard focuses on clear KPI hierarchy, structured financial storytelling,
 
 ## Learning Outcomes
 - Financial KPI modeling
-- Time intelligence calculations in DAX
+- Time based calculations
 - Executive dashboard design principles
 - Segment level contribution analysis
 - Data storytelling for business reporting
